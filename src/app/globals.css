@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pie-crust: #FF6B35;
+  --pie-filling: #F7C59F;
+  --pie-edge: #2E4057;
+  --pie-cream: #FFF8F0;
+  --background: #FFF8F0;
+  --foreground: #2E4057;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.pie-gradient {
+  background: linear-gradient(135deg, var(--pie-crust) 0%, #FF8C5A 100%);
+}
+
+.pie-card {
+  @apply bg-white rounded-2xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1;
+}
+
+.pie-btn {
+  @apply bg-pie-crust text-white px-6 py-3 rounded-full font-semibold transition-all duration-200 hover:bg-opacity-90 hover:scale-105;
+}
+
+.pie-progress {
+  @apply h-3 bg-gray-200 rounded-full overflow-hidden;
+}
+
+.pie-progress-bar {
+  @apply h-full bg-pie-crust rounded-full transition-all duration-500;
+}
